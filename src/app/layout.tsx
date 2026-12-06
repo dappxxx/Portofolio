@@ -6,6 +6,7 @@ import { profile } from "@/data/portfolio";
 import { fontVariables } from "@/lib/fonts";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://dafanrusydahakim.vercel.app"),
   title: `${profile.name} — ${profile.role}`,
   description: profile.tagline,
   openGraph: {
